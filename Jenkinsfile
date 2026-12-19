@@ -1,4 +1,4 @@
-pipeline {
+xpipeline {
     agent any 
         stages {
             stage("Get code"){
